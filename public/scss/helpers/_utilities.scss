@@ -63,3 +63,22 @@ height: 100%;
 .text-gray{
   color: $dusty-gray-hex;
 }
+
+/* ========== Service Feature Row — responsive ========== */
+@media (max-width: 991px) {
+    .svc-feature-row {
+        grid-template-columns: 60px 1fr !important;
+        .svc-feature-img { display: none; }
+    }
+}
+@media (max-width: 767px) {
+    .svc-split-left {
+        position: static !important;
+        padding: 60px 0 40px !important;
+        border-right: none !important;
+        border-bottom: 1px solid rgba(0,0,0,0.07);
+    }
+    .svc-split-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
